@@ -17,6 +17,16 @@
 - 扫描 `~/conference`、`~/im-sdk`、`~/code` 下所有 git 仓（提交标题 + 正文 + 新增文档 + 未提交改动 + worktree）
 - 中文文件名需 `git -c core.quotepath=false`
 
+## 发布（每次生成周报后必做，不必再问）
+自 2026-12-17 这期起执行；更早的周报不补传、不改动。
+
+1. 本地：提交 `YYYY-MM-DD.md`
+2. git 远端：直接 `git push origin main`，不 force push
+3. Matrx Docs：在团队 Report 文件夹 https://docs.matrx.io/spaces/XwpO6gE9NYlAKmk6YSNHJ6/folder/VB8HAJv6Y3NtHeUfhHLHtn 的当周文档里放一份，走 MCP `matrx-docs`
+   - 文档名 `周报 W<周数> <本周一 MMDD>`，例：`周报 W51 1214`；已有就追加自己的一段，没有就新建
+   - 全组共用，只改自己的段落；只放正文，文末备忘（HTML 注释）不上传
+   - 之后改周报，git 和文档两边一起改；改文档前先重读，文档上的手工修改以文档为准并同步回本地
+
 ## 禁改
 - 已归档的历史周报不改动，除非用户明确要求
 - `TEMPLATE.md` 结构只在用户明确要求时调整
